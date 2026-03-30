@@ -1,0 +1,18 @@
+{
+  "ownerId": "kn7ej3rkcaj80aygz0v9xy6x198338r4",
+  "slug": "wolai-api-skill",
+  "version": "1.0.5",
+  "publishedAt": 1774426498338,
+  "credentials": {
+    "WOLAI_TOKEN": {
+      "type": "string",
+      "description": "wolai App Token（永久有效），通过 POST /token 用 appId+appSecret 换取",
+      "required": true,
+      "sensitive": true
+    }
+  },
+  "source": {
+    "type": "github",
+    "url": "https://github.com/cizixiu/wolai-api-skill"
+  }
+}
